@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Color Changer - DOM Project</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body">
+
+    <h1 id="heading">Welcome to DOM Color Changer</h1>
+
+    <p id="para">
+        This website demonstrates DOM Manipulation using JavaScript.
+    </p>
+
+    <div class="buttons">
+        <h3>Background Color</h3>
+        <button onclick="changeBg('lightblue')">Blue</button>
+        <button onclick="changeBg('lightgreen')">Green</button>
+        <button onclick="changeBg('lightpink')">Pink</button>
+        <button onclick="changeBg('white')">Reset</button>
+
+        <h3>Text Color</h3>
+        <button onclick="changeTextColor('red')">Red</button>
+        <button onclick="changeTextColor('purple')">Purple</button>
+        <button onclick="changeTextColor('black')">Black</button>
+
+        <h3>Font Size</h3>
+        <button onclick="increaseFont()">A+</button>
+        <button onclick="decreaseFont()">A-</button>
+
+        <h3>Theme</h3>
+        <button onclick="toggleTheme()">Dark / Light Mode</button>
+
+        <h3>Change Heading Text</h3>
+        <button onclick="changeText()">Change Text</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
